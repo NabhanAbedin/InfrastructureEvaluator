@@ -1,0 +1,9 @@
+services:
+  app:
+    image: alpine:3
+    depends_on:
+      worker:
+        condition: service_completed_successfully
+  worker:
+    image: alpine:3
+    command: ["true"]

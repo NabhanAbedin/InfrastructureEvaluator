@@ -1,0 +1,5 @@
+services:
+  first:
+    image: alpine:3
+  second:
+    image: busybox:1

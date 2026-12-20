@@ -1,0 +1,8 @@
+services:
+  app:
+    image: alpine:3
+    depends_on:
+      worker:
+        condition: service_started
+  worker:
+    image: alpine:3

@@ -1,0 +1,8 @@
+services:
+  app-db:
+    image: postgres:15-alpine
+
+  app-service:
+    image: example-app:1.0
+    depends_on:
+      - app-db

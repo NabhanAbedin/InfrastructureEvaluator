@@ -1,0 +1,17 @@
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/bin/Debug/net9.0/InfrastructureEvaluator
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/bin/Debug/net9.0/InfrastructureEvaluator.deps.json
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/bin/Debug/net9.0/InfrastructureEvaluator.runtimeconfig.json
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/bin/Debug/net9.0/InfrastructureEvaluator.dll
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/bin/Debug/net9.0/InfrastructureEvaluator.pdb
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.AssemblyInfoInputs.cache
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.AssemblyInfo.cs
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.csproj.CoreCompileInputs.cache
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.dll
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/refint/InfrastructureEvaluator.dll
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.pdb
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.genruntimeconfig.cache
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/ref/InfrastructureEvaluator.dll
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/bin/Debug/net9.0/YamlDotNet.dll
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.csproj.AssemblyReference.cache
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/Infrastr.7C47461F.Up2Date

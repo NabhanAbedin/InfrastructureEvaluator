@@ -1,0 +1,10 @@
+services:
+  app:
+    image: alpine:3
+    depends_on:
+      worker:
+        condition: service_healthy
+  worker:
+    image: alpine:3
+    healthcheck:
+      test: ["CMD", "true"]
