@@ -12,7 +12,8 @@ public class MissingDependencyRuleTest
     [Fact]
     public void MissingDependencyTest()
     {
-        var file = new InfraFile("test.yaml");
+        var file = new InfraFile();
+        file.FileName = "test.yaml";
         
         var serviceOne = new ServiceSettings();
         serviceOne.ImageName = "test-service-1";
@@ -36,7 +37,8 @@ public class MissingDependencyRuleTest
     [Fact]
     public void NoMissingDependencyTest()
     {
-        var file = new InfraFile("test.yaml");
+        var file = new InfraFile();
+        file.FileName = "test.yaml";
         
         var serviceOne = new ServiceSettings();
         serviceOne.ImageName = "test-service-1";
@@ -58,7 +60,8 @@ public class MissingDependencyRuleTest
     [Fact]
     public void MultipleMissingDependenciesTest()
     {
-        var file = new InfraFile("test.yaml");
+        var file = new InfraFile();
+        file.FileName = "test.yaml";
         
         var serviceOne = new ServiceSettings();
         serviceOne.ImageName = "test-service-1";

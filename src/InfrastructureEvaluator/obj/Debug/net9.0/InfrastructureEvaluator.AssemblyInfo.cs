@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InfrastructureEvaluator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd3bf4a34413a67c6fd9a4d4fc2fbb872e0c7d39")]
 [assembly: System.Reflection.AssemblyProductAttribute("InfrastructureEvaluator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InfrastructureEvaluator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

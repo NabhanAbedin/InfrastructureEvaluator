@@ -9,7 +9,8 @@ public class BuilderTests
     [Fact]
     public void CorrectDependencyTest()
     {
-        var file = new InfraFile("test.yaml");
+        var file = new InfraFile();
+        file.FileName = "test.yaml";
         
         var serviceOne = new ServiceSettings();
         serviceOne.ImageName = "test-service-1";
@@ -39,7 +40,8 @@ public class BuilderTests
     [Fact]
     public void MissingDependencyTest()
     {
-        var file = new InfraFile("test.yaml");
+        var file = new InfraFile();
+        file.FileName = "test.yaml";
         
         var serviceOne = new ServiceSettings();
         serviceOne.ImageName = "test-service-1";
@@ -62,7 +64,8 @@ public class BuilderTests
     [Fact]
     public void CorrectDependencyReverse()
     {
-        var file = new InfraFile("test.yaml");
+        var file = new InfraFile();
+        file.FileName = "test.yaml";
         
         var serviceTwo = new ServiceSettings();
         serviceTwo.ImageName = "test-db-1";
@@ -92,7 +95,8 @@ public class BuilderTests
     [Fact]
     public void TwoMissingDepdenciesTest()
     {
-        var file = new InfraFile("test.yaml");
+        var file = new InfraFile();
+        file.FileName = "test.yaml";
         
         var serviceOne = new ServiceSettings();
         serviceOne.ImageName = "test-service-1";

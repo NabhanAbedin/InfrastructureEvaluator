@@ -15,3 +15,4 @@
 /Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/bin/Debug/net9.0/YamlDotNet.dll
 /Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.csproj.AssemblyReference.cache
 /Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/Infrastr.7C47461F.Up2Date
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/src/InfrastructureEvaluator/obj/Debug/net9.0/InfrastructureEvaluator.sourcelink.json

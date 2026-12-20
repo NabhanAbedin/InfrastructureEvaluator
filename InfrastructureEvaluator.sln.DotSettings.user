@@ -9,5 +9,6 @@
     &lt;TestId&gt;xUnit::A22FFECD-6F9A-40C4-8280-9C2D2242BA27::net9.0::InfrastructureEvaluator.Tests.Patterns.MissingDependencyRuleTest.NoMissingDependencyTest&lt;/TestId&gt;
     &lt;TestId&gt;xUnit::A22FFECD-6F9A-40C4-8280-9C2D2242BA27::net9.0::InfrastructureEvaluator.Tests.Patterns.MissingDependencyRuleTest.MultipleMissingDependenciesTest&lt;/TestId&gt;
     &lt;TestId&gt;xUnit::A22FFECD-6F9A-40C4-8280-9C2D2242BA27::net9.0::InfrastructureEvaluator.Tests.Patterns.MissingDependencyRuleTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::A22FFECD-6F9A-40C4-8280-9C2D2242BA27::net9.0::InfrastructureEvaluator.Tests.Graph.BuilderTests&lt;/TestId&gt;
   &lt;/TestAncestor&gt;
 &lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

@@ -169,6 +169,25 @@ call each other.
 **Later, outside Round 1:** `git init`, a `.gitignore`, and a CI workflow that
 builds and runs the tests.
 
+## Future ideas
+
+Not planned yet. Revisit when the relevant phase starts.
+
+### Unsupported keys, reported to two consumers
+
+The parser currently ignores Compose keys it doesn't support, without reporting
+them. Later, it should produce a list of those keys as part of its result. The
+same list then goes to two places:
+
+1. **The user:** shown in the analysis output as "not analyzed", next to the
+   observations, so they know what the results don't cover.
+2. **Me, the developer:** collected across runs as logs or telemetry, so I can see
+   which unsupported keys appear most often and decide what to support next.
+
+The parser only produces the list. Where it's sent is a separate decision.
+Possible storage for the developer logs is DynamoDB, since Postgres may need to
+run all the time, but choose this when there are real users and a hosting setup.
+
 ## Later rounds
 
 Each round adds one capability, with a correct and an incorrect example.

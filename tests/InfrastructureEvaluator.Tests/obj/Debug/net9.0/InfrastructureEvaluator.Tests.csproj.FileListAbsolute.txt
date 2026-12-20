@@ -103,3 +103,4 @@
 /Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/tests/InfrastructureEvaluator.Tests/obj/Debug/net9.0/InfrastructureEvaluator.Tests.pdb
 /Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/tests/InfrastructureEvaluator.Tests/obj/Debug/net9.0/InfrastructureEvaluator.Tests.genruntimeconfig.cache
 /Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/tests/InfrastructureEvaluator.Tests/obj/Debug/net9.0/ref/InfrastructureEvaluator.Tests.dll
+/Users/nabhanabedin/NabhanAbedin/InfrastructureEvaluator/tests/InfrastructureEvaluator.Tests/obj/Debug/net9.0/InfrastructureEvaluator.Tests.sourcelink.json
