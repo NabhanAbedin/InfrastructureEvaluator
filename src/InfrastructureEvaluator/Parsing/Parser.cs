@@ -43,7 +43,15 @@ public class Parser
         {
             foreach (var rawOutput in map)
             {
-                dependedOnList.Add(rawOutput.Key.ToString());
+                if (rawOutput.Key is string serviceName)
+                {
+                    dependedOnList.Add(serviceName);
+                }
+                else
+                {
+                    throw new InvalidOperationException(
+                        "Each service in depends_on must be a plain name.");
+                }
             }
         }
         else
