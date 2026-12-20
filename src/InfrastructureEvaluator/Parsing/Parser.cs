@@ -15,7 +15,42 @@ public class Parser
             .Build();
         InfraFile file = deserializer.Deserialize<InfraFile>(yaml);
         file.FileName = fileName;
+
+        foreach (var service in file.ServiceSettingsMap)
+        {
+            var list = BuildDependsOn(service.Value.RawDependsOn);
+            service.Value.DependedOnServices = list;
+        }
         
         return file;
+    }
+
+    private static List<string> BuildDependsOn(object rawDependsOn)
+    {
+        if (rawDependsOn is null) return new List<string>();
+        
+        
+        List<string> dependedOnList = new();
+        
+        if (rawDependsOn is List<Object> list)
+        {
+            foreach (var rawOutput in list)
+            {
+                dependedOnList.Add(rawOutput.ToString());
+            }
+        }
+        else if (rawDependsOn is Dictionary<object, object> map)
+        {
+            foreach (var rawOutput in map)
+            {
+                dependedOnList.Add(rawOutput.Key.ToString());
+            }
+        }
+        else
+        {
+            throw new InvalidOperationException("depends on must be a list or a map.");
+        }
+        
+        return dependedOnList;
     }
 }
