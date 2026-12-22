@@ -188,6 +188,26 @@ The parser only produces the list. Where it's sent is a separate decision.
 Possible storage for the developer logs is DynamoDB, since Postgres may need to
 run all the time, but choose this when there are real users and a hosting setup.
 
+### Graph visualization
+
+Show the user's Compose file as a diagram of the graph the tool already builds,
+with the observations drawn on it:
+
+- **Nodes:** services, possibly styled by role (database, app, proxy).
+- **Edges:** dependencies. Declared edges are solid and inferred edges are dashed,
+  so an inferred edge with no declared match shows an undeclared dependency.
+- **Observations:** attached to what they're about. For example, a missing
+  dependency points to a red "not defined" node, and a hardcoded secret is a
+  warning badge on its service.
+- **Networks:** boxes around the services they contain, once networks are modeled.
+
+**Possible first step, with no frontend:** export the graph as a Mermaid or
+Graphviz DOT diagram, for example from a CLI option. GitHub renders Mermaid in
+Markdown, and the export proves the graph can be serialized cleanly.
+
+**What matters now:** keep the graph and observations free of printing and
+console logic, so a visualization only needs to read them.
+
 ## Later rounds
 
 Each round adds one capability, with a correct and an incorrect example.
