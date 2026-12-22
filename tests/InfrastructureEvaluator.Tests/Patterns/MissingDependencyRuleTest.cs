@@ -3,14 +3,13 @@ using InfrastructureEvaluator.Parsing;
 using InfrastructureEvaluator.Graph;
 using InfrastructureEvaluator.Models;
 using InfrastructureEvaluator.Patterns;
-using Rule = InfrastructureEvaluator.Patterns.Rule;
 
 namespace InfrastructureEvaluator.Tests.Patterns;
 
 public class MissingDependencyRuleTest
 {
     [Fact]
-    public void MissingDependencyTest()
+    public void Judge_OneMissingDependency_ReturnsOneObservation()
     {
         var file = new InfraFile();
         file.FileName = "test.yaml";
@@ -24,7 +23,7 @@ public class MissingDependencyRuleTest
         
         var graph = Builder.build(file);
         
-        var observations = Rule.judge(graph);
+        var observations = MissingDependencyRule.judge(graph);
         var observation = Assert.Single(observations);
         
         Assert.Equal(ObservationType.MissingDependency, observation.observationType);
@@ -35,7 +34,7 @@ public class MissingDependencyRuleTest
     }
 
     [Fact]
-    public void NoMissingDependencyTest()
+    public void Judge_NoMissingDependencies_ReturnsNoObservations()
     {
         var file = new InfraFile();
         file.FileName = "test.yaml";
@@ -52,13 +51,13 @@ public class MissingDependencyRuleTest
 
         var graph = Builder.build(file);
         
-        var observations = Rule.judge(graph);
+        var observations = MissingDependencyRule.judge(graph);
         Assert.Equal(0,observations.Count);
         
     }
 
     [Fact]
-    public void MultipleMissingDependenciesTest()
+    public void Judge_MissingDependenciesAcrossServices_ReturnsOneObservationPerMissingName()
     {
         var file = new InfraFile();
         file.FileName = "test.yaml";
@@ -78,7 +77,7 @@ public class MissingDependencyRuleTest
         file.ServiceSettingsMap.Add("test-service-2", serviceTwo);
         
         var graph = Builder.build(file);
-        var observations = Rule.judge(graph);
+        var observations = MissingDependencyRule.judge(graph);
         
         Assert.Collection(observations,
             first =>

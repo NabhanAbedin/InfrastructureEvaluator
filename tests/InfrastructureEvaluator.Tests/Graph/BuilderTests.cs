@@ -7,7 +7,7 @@ namespace InfrastructureEvaluator.Tests.Graph;
 public class BuilderTests
 {
     [Fact]
-    public void CorrectDependencyTest()
+    public void Build_DependencyIsDefined_LinksServiceToDependency()
     {
         var file = new InfraFile();
         file.FileName = "test.yaml";
@@ -38,7 +38,7 @@ public class BuilderTests
     }
 
     [Fact]
-    public void MissingDependencyTest()
+    public void Build_DependencyIsMissing_RecordsItAsUnresolved()
     {
         var file = new InfraFile();
         file.FileName = "test.yaml";
@@ -62,7 +62,7 @@ public class BuilderTests
     }
 
     [Fact]
-    public void CorrectDependencyReverse()
+    public void Build_DependencyAddedBeforeService_StillLinksThem()
     {
         var file = new InfraFile();
         file.FileName = "test.yaml";
@@ -93,7 +93,7 @@ public class BuilderTests
     }
 
     [Fact]
-    public void TwoMissingDepdenciesTest()
+    public void Build_TwoDependenciesMissing_RecordsBothUnderOneService()
     {
         var file = new InfraFile();
         file.FileName = "test.yaml";

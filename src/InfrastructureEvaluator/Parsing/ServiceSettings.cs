@@ -5,7 +5,7 @@ namespace InfrastructureEvaluator.Parsing;
 public class ServiceSettings
 {
     [YamlMember(Alias = "image")]
-    public string ImageName  {get; set;}
+    public string? ImageName  {get; set;}
     
     [YamlIgnore]
     public List<string> DependedOnServices { get; set; } = new();

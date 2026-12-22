@@ -14,10 +14,25 @@ public class Parser
             .IgnoreUnmatchedProperties()
             .Build();
         InfraFile file = deserializer.Deserialize<InfraFile>(yaml);
+
+        if (file is null)
+        {
+            throw new InvalidOperationException($"{fileName} is empty.");
+        }
+        
         file.FileName = fileName;
+        
+        if (file.ServiceSettingsMap is null)
+        {
+            throw new InvalidOperationException($"{fileName} contains no services.");
+        }
 
         foreach (var service in file.ServiceSettingsMap)
         {
+            if (service.Value is null)
+            {
+                throw new InvalidOperationException($"{service.Key} service is empty.");
+            }
             var list = BuildDependsOn(service.Value.RawDependsOn);
             service.Value.DependedOnServices = list;
         }
@@ -25,18 +40,24 @@ public class Parser
         return file;
     }
 
-    private static List<string> BuildDependsOn(object rawDependsOn)
+    private static List<string> BuildDependsOn(object? rawDependsOn)
     {
         if (rawDependsOn is null) return new List<string>();
-        
-        
         List<string> dependedOnList = new();
         
         if (rawDependsOn is List<Object> list)
         {
             foreach (var rawOutput in list)
             {
-                dependedOnList.Add(rawOutput.ToString());
+                if (rawOutput is string serviceName)
+                {
+                    dependedOnList.Add(serviceName);
+                }
+                else
+                {
+                    throw new InvalidOperationException(
+                        "Each service in depends_on must be a plain name.");
+                }
             }
         }
         else if (rawDependsOn is Dictionary<object, object> map)
